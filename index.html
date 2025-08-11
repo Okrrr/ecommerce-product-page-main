@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  
+  <title>Brian Korir | E-commerce product page</title>
+
+  <link rel="stylesheet" href="./index.css">
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <!-- <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style> -->
+</head>
+<body>
+
+ <header class="header">
+        <div class="container">
+            <nav class="nav">
+                <div class="logo">sneakers</div>
+                <ul class="nav-links">
+                    <li><a href="#">Collections</a></li>
+                    <li><a href="#">Men</a></li>
+                    <li><a href="#">Women</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+                <div class="nav-right">
+                    <div class="cart-container">
+                        <svg class="cart-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17M17 13v4a2 2 0 01-2 2H9a2 2 0 01-2-2v-4m8 0V9a2 2 0 00-2-2H9a2 2 0 00-2 2v4.01"></path>
+                        </svg>
+                        <span class="cart-counter">0</span>
+                    </div>
+                    <div class="profile-pic">
+                        <img src="./images/image-avatar.png" alt="Profile Picture">
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <div class="container">
+            <div class="product-section">
+                <div class="product-images">
+                    <div class="main-image" id="mainImage">
+                      <img src="./images/image-product-1.jpg" alt="Sneaker" id="mainImageElement">
+                        <!-- <div class="sneaker-main">
+                            <div class="sneaker"></div>
+                        </div> -->
+                    </div>
+                    <div class="thumbnails">
+                        <div class="thumbnail thumb1" data-main-image="./images/image-product-1.jpg">
+                          <!-- data-thumb-image="./images/image-product-1-thumbnail.jpg"> -->
+                          <!-- <img src="./images/image-product-1.jpg" alt="Sneaker 1"> -->
+                          <!-- <img src="./images/image-product-1-thumbnail.jpg" alt="thumb1"> -->
+                        </div>
+                        <div class="thumbnail thumb2"
+                          data-main-image="./images/image-product-2.jpg">
+                          <!-- data-thumb-image="./images/image-product-2-thumbnail.jpg"> -->
+                          <!-- <img src="./images/image-product-2.jpg" alt="Sneaker 2"> -->
+                          <!-- <img src="./images/image-product-2-thumbnail.jpg" alt="thumb2"> -->
+                        </div>
+                        <div class="thumbnail thumb3"
+                          data-main-image="./images/image-product-3.jpg">
+                          <!-- data-thumb-image="./images/image-product-3-thumbnail.jpg"> -->
+                          <!-- <img src="./images/image-product-3.jpg" alt="Sneaker 3"> -->
+                          <!-- <img src="./images/image-product-3-thumbnail.jpg" alt="thumb3"> -->
+                        </div>
+                        <div class="thumbnail thumb4"
+                          data-main-image="./images/image-product-4.jpg">
+                          <!-- data-thumb-image="./images/image-product-4-thumbnail.jpg"> -->
+                          <!-- <img src="./images/image-product-4.jpg" alt="Sneaker 4"> -->
+                          <!-- <img src="./images/image-product-4-thumbnail.jpg" alt="thumb4"> -->
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-info">
+                    <div class="company-name">Sneaker Company</div>
+                    <h1 class="product-title">Fall Limited Edition Sneakers</h1>
+                    <p class="product-description">
+                        These low-profile sneakers are your perfect casual wear companion. Featuring a durable rubber outer sole, they'll withstand everything the weather can offer.
+                    </p>
+                    
+                    <div class="pricing">
+                        <div>
+                            <span class="current-price">$125.00</span>
+                            <span class="discount">50%</span>
+                            <span class="original-price">$250.00</span>
+                        </div>
+                    </div>
+
+                    <div class="quantity-cart">
+                        <div class="quantity-selector">
+                            <button class="quantity-btn" onclick="changeQuantity(-1)">−</button>
+                            <span class="quantity" id="quantity">0</span>
+                            <button class="quantity-btn" onclick="changeQuantity(1)">+</button>
+                        </div>
+                        <button class="add-to-cart">
+                            <svg class="cart-icon-btn" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17M17 13v4a2 2 0 01-2 2H9a2 2 0 01-2-2v-4m8 0V9a2 2 0 00-2-2H9a2 2 0 00-2 2v4.01"/>
+                            </svg>
+                            Add to cart
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+
+
+    <!-- Lightbox Modal -->
+<div class="lightbox" id="lightbox">
+    <div class="lightbox-content">
+        <span class="close-lightbox">&times;</span>
+        <img src="" alt="Enlarged Product View" id="lightbox-image">
+        <button class="lightbox-prev">&#10094;</button>
+        <button class="lightbox-next">&#10095;</button>
+    </div>
+</div>
+
+    <script src="./index.js"></script>
+
+
+  
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+    Coded by <a href="#">Brian Korir</a>.
+  </div>
+</body>
+</html>
